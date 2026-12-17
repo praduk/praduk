@@ -4,6 +4,8 @@
  
 ## :computer: Tech Stack
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=white)
+![macOS](https://img.shields.io/badge/macOS-000000?style=for-the-badge&logo=apple&logoColor=white)
+![Windows](https://img.shields.io/badge/Windows-0078D4?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyMiAyMiI%2BPHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0wIDBoMTB2MTBIMHpNMTIgMGgxMHYxMEgxMnpNMCAxMmgxMHYxMEgwek0xMiAxMmgxMHYxMEgxMnoiLz48L3N2Zz4%3D)
 
 ![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
