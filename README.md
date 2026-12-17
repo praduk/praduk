@@ -25,6 +25,8 @@
 
 ![Git](https://img.shields.io/badge/-Git-%23F05032?style=for-the-badge&logo=git&logoColor=%23ffffff)
 ![CMake](https://img.shields.io/badge/CMake-064F8C?style=for-the-badge&logo=cmake&logoColor=white)
+![GNU Make](https://img.shields.io/badge/GNU%20Make-A42E2B?style=for-the-badge&logo=gnu&logoColor=white)
+![Meson](https://img.shields.io/badge/Meson-0078D4?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAzklEQVRYw8VXQQ7AIAgT/v9nd1qiicO2oOOoQEtRjK0lrffeM/FWBWxmUi4pKKqaJUI5o3IzJGBHttcoCchJPWgIia1D%2BpRvSISbWXCEhFcA7CwqxJWgSltKcwp81YorLYgKc8TppE2S7MCZCYeOa7gF9IwH/SEC6kuHqOOrxZsGKaCQQ2Mcda5W6M13dQ58KlBtjFoUgRMH1ZSk0bVk85W2QComI%2BuohJonpcAIKv8L/pqAJQpUmLX23ztgq77dIDPilt1nBnRaRxOc%2Bpo9BAGL84TOLgUAAAAASUVORK5CYII%3D)
 
 ![Vim](https://img.shields.io/badge/-VIM-%7EBF50CC?style=for-the-badge&logo=vim)
 ![VS Code](https://img.shields.io/badge/-VSCode-%23007ACC?style=for-the-badge&logo=visual-studio-code)
